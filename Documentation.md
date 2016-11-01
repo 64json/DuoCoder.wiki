@@ -23,6 +23,10 @@ Also, **NOTE** that there should be no case that any `(no)` of the wrapper is om
 
 Even if a wrapper wraps around nothing, the wrapper should be on the line corresponding to that in other languages.
 
+To meet our goals, **minimize the number of wrappers**.
+
+DuoCoder may **only notify the changes that are related to their category**.
+
 Check out the difference between C++ and Python sample codes below.
 
 ### C++
