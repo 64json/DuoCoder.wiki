@@ -50,7 +50,7 @@ It shows the **description** on bottom right panel on the application.
 
 It is in **[Markdown](http://daringfireball.net/projects/markdown/) format**, which is well explained in [adam-p/markdown-here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
 
-To meet our goals, write the description **as simple as possible**.
+To meet our goals, **write the description as simple as possible**.
 
 You may put some links to other detailed related documentations.
 
