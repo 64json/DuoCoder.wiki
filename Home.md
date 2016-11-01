@@ -4,5 +4,5 @@
   * To complete descriptions
   * To add categories
   * To add languages
-* System
+* Application
   * _Wiki is not ready yet_
