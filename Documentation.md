@@ -6,7 +6,7 @@ In each `language` directory, there are two files, **code.`ext`** and **desc.md*
 ## code.`ext`
 Extension `ext` is same as the name of its parent `language` directory.
 
-It contains the source code which appears on [_ACE editor_](https://github.com/ajaxorg/ace) on the application.
+It contains the **source code** which appears on [_ACE editor_](https://github.com/ajaxorg/ace) on the application.
 
 For the sake of exact matching among languages, code parts should be wrapped with
 **`#(no){[`** and **`]}`**.
@@ -42,9 +42,13 @@ Check out the difference between C++ and Python sample codes below.
 ```
 
 ## desc.md
-It shows the description on bottom right panel on the application.
+It shows the **description** on bottom right panel on the application.
 
-It is in [Markdown](http://daringfireball.net/projects/markdown/) format, which is well explained in [adam-p/markdown-here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+It is in **[Markdown](http://daringfireball.net/projects/markdown/) format**, which is well explained in [adam-p/markdown-here](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+
+To meet our goals, write the description **as simple as possible**.
+
+You may put some links to other detailed related documentations.
 
 Check out a sample markdown below.
 ```
