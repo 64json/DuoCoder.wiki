@@ -1,5 +1,5 @@
 # Contributing to the Documentation
-All the language data are stored in [/public/data/](https://github.com/parkjs814/DuoCoder/tree/master/public/data), in the form of /public/data/`category`/`subcategory`/`language`/.
+All the language data are stored in [/public/data/](https://github.com/parkjs814/DuoCoder/tree/master/public/data), in the form of /public/data/[`category`](https://github.com/parkjs814/DuoCoder/tree/master/public/data/var)/[`subcategory`](https://github.com/parkjs814/DuoCoder/tree/master/public/data/var/data_structure)/[`language`](https://github.com/parkjs814/DuoCoder/tree/master/public/data/var/data_structure/cpp)/.
 
 In each `language` directory, there are two files.
 
