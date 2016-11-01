@@ -8,7 +8,7 @@ Extension `ext` is same as the name of its parent `language` directory.
 
 It contains the source code which appears on [_ACE editor_](https://github.com/ajaxorg/ace) on the application.
 
-For the sake of exact matching between two languages, code parts should be wrapped with
+For the sake of exact matching among languages, code parts should be wrapped with
 `#(no){[` and `]}`.
 
 Correspondent code parts among languages share the same `(no)` in the wrapper.
